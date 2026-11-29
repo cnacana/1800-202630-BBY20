@@ -11,8 +11,8 @@ class SiteNavbar extends HTMLElement {
             <nav class="navbar navbar-expand-lg navbar-light bg-secondary">
                 <div class="container-fluid">
                     <a class="navbar-brand" href="/">
-                        <img src="${newIconUrl}" height="36" alt="Calandardemo">
-                        Calandardemo
+                        <img src="${newIconUrl}" height="36" alt="Backtrack">
+                        Backtrack
                     </a>
                     <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent"
                         aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
