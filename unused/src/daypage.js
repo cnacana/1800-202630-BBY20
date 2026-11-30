@@ -39,4 +39,3 @@ try {
       saveButton.disabled = false;
     }
   }
-});
